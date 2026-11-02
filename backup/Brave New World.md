@@ -1,1 +1,1 @@
-The World State！
+State of the world
